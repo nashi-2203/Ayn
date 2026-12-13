@@ -1,0 +1,471 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#11172b">
+<meta name="description" content="A little letter for Ayn, for everything we've been and everything we're still going to become.">
+<title>To Ayn, My North Star</title>
+<style>
+:root{color-scheme:dark;--ink:#f8f0e8;--muted:#c9bdc5;--gold:#e7c99d;--rose:#dba9b7;--night:#101321}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;min-height:100vh;color:var(--ink);font-family:Georgia,"Times New Roman",serif;background:radial-gradient(ellipse at 50% 0%,#34304a 0%,#191b2d 38%,#101321 78%);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.48;background-image:radial-gradient(1px 1px at 12% 18%,#fff 98%,transparent),radial-gradient(1px 1px at 78% 22%,#fff 98%,transparent),radial-gradient(1.5px 1.5px at 35% 65%,#f5d9c9 98%,transparent),radial-gradient(1px 1px at 88% 74%,#fff 98%,transparent),radial-gradient(1px 1px at 62% 46%,#fff 98%,transparent),radial-gradient(1px 1px at 19% 83%,#fff 98%,transparent);background-size:390px 390px}
+main{position:relative;z-index:1;width:min(900px,100%);margin:auto;padding:58px 22px 70px}
+.hero{text-align:center;padding:34px 10px 38px}
+.eyebrow{font:600 .68rem/1.5 system-ui,sans-serif;letter-spacing:.32em;text-transform:uppercase;color:var(--gold)}
+h1{font-weight:400;font-size:clamp(2.8rem,8vw,5.4rem);line-height:1.02;margin:20px 0 14px;letter-spacing:-.045em}
+h1 em{color:var(--rose);font-weight:400}
+.subtitle{color:var(--muted);font-size:1.05rem;line-height:1.7;max-width:520px;margin:0 auto}
+.ornament{display:flex;align-items:center;justify-content:center;gap:13px;color:var(--gold);margin:30px auto 0;font-size:1.1rem}
+.ornament:before,.ornament:after{content:"";height:1px;width:58px;background:linear-gradient(90deg,transparent,var(--gold))}
+.ornament:after{transform:rotate(180deg)}
+.opening{display:flex;justify-content:center;margin:12px 0 30px}
+button{font:600 .76rem system-ui,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#201b26;background:linear-gradient(135deg,#f0d9b8,#d9aab7);border:0;border-radius:999px;padding:15px 25px;cursor:pointer;box-shadow:0 8px 30px #0005;transition:transform .2s,filter .2s}
+button:hover{transform:translateY(-2px);filter:brightness(1.06)}
+button:focus-visible{outline:2px solid white;outline-offset:4px}
+.letter-wrap{max-width:720px;margin:0 auto;perspective:1200px}
+.letter{
+  background:
+    radial-gradient(ellipse at 15% 0%,rgba(166,231,255,.16),transparent 45%),
+    linear-gradient(145deg,#1c6fae 0%,#155b9b 52%,#174b83 100%);
+  color:#effaff;
+  border:1px solid rgba(176,235,255,.72);
+  border-radius:8px;
+  padding:clamp(27px,6vw,62px);
+  box-shadow:
+    0 18px 55px rgba(0,0,0,.35),
+    0 0 22px rgba(91,190,255,.16),
+    inset 0 0 0 4px rgba(205,247,255,.08);
+  position:relative;
+  overflow:hidden;
+}
+.letter:before{
+  content:"";
+  position:absolute;
+  inset:9px;
+  border:1px solid rgba(211,246,255,.42);
+  border-radius:4px;
+  pointer-events:none;
+}
+.letter[hidden]{display:none}
+.letter-inner{position:relative;z-index:1}
+.transmission-label{font:700 .66rem/1.5 system-ui,sans-serif;letter-spacing:.2em;text-align:center;color:#bdeaff;margin:0 0 30px;text-transform:uppercase}
+.salutation{font-size:clamp(1.35rem,4vw,1.75rem);font-style:italic;color:#d9f3ff;margin:0 0 27px}
+.letter p{font-size:clamp(1rem,2.1vw,1.13rem);line-height:1.95;margin:0 0 20px;color:#edf8ff}
+.letter p:last-of-type{margin-bottom:0}
+.letter .signoff,.letter .signature{color:#d9f3ff!important}
+.signoff{margin-top:32px!important;color:#68485b!important;font-style:italic}
+.signature{font-size:1.55rem!important;color:#68485b!important;margin-top:5px!important}
+.footer{text-align:center;padding:35px 12px 0;color:#c9bdc5}
+.footer .heart{font-size:1.2rem;color:var(--rose);margin-bottom:12px}
+.footer p{font: .72rem/1.8 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;margin:0}
+.small-note{margin-top:16px!important;text-transform:none!important;letter-spacing:0!important;color:#938b9c;font-size:.7rem!important}
+
+/* Deep-space anniversary styling */
+body{background:radial-gradient(ellipse at 50% -10%,#39466f 0%,#202744 27%,#11172b 58%,#080d1c 100%)}
+body:before{opacity:.72;background-image:
+ radial-gradient(1px 1px at 8% 12%,#fff 98%,transparent),
+ radial-gradient(1.5px 1.5px at 22% 44%,#d9e5ff 98%,transparent),
+ radial-gradient(1px 1px at 76% 18%,#fff 98%,transparent),
+ radial-gradient(2px 2px at 87% 61%,#f4d9c8 98%,transparent),
+ radial-gradient(1px 1px at 48% 83%,#fff 98%,transparent),
+ radial-gradient(1px 1px at 65% 37%,#fff 98%,transparent),
+ radial-gradient(1px 1px at 34% 8%,#fff 98%,transparent);
+ background-size:430px 430px}
+body:after{content:"";position:fixed;width:360px;height:360px;border-radius:50%;top:8%;left:50%;transform:translateX(-50%);background:radial-gradient(circle at 35% 35%,#b7c7ec22,transparent 68%);filter:blur(8px);pointer-events:none}
+.eyebrow{color:#c6d5f7}
+h1 em{color:#c8b8f0}
+.ornament{color:#d5c5ff}
+.ornament:before,.ornament:after{background:linear-gradient(90deg,transparent,#aebce9)}
+
+.system-message{
+  position:relative;
+  width:min(760px,100%);
+  margin:25px auto 0;
+  padding:clamp(17px,3.5vw,27px) clamp(19px,4.5vw,38px);
+  color:#efffff;
+  background:
+    linear-gradient(135deg,rgba(114,239,255,.22),transparent 28%),
+    linear-gradient(115deg,#39c9ed 0%,#168fe8 54%,#0873d5 100%);
+  border:2px solid rgba(177,250,255,.95);
+  outline:1px solid rgba(75,210,255,.65);
+  box-shadow:
+    0 0 0 4px rgba(22,158,224,.18),
+    0 0 22px rgba(62,206,255,.38),
+    inset 0 0 0 3px rgba(222,255,255,.22),
+    inset 0 -13px 25px rgba(0,64,160,.17);
+  border-radius:3px;
+}
+.system-message:before,
+.system-message:after{
+  content:"";
+  position:absolute;
+  pointer-events:none;
+}
+.system-message:before{
+  inset:5px;
+  border:1px solid rgba(224,255,255,.7);
+  border-radius:1px;
+}
+.system-message:after{
+  top:10px;right:15px;width:44px;height:13px;
+  border-top:2px solid rgba(226,255,255,.8);
+  border-right:2px solid rgba(226,255,255,.8);
+  opacity:.7;
+}
+.system-message-text{
+  display:block;
+  position:relative;
+  z-index:1;
+  text-align:center;
+  font-family:"Arial Narrow","Roboto Condensed",Impact,system-ui,sans-serif;
+  font-size:clamp(.9rem,3.3vw,1.8rem);
+  line-height:1.35;
+  font-weight:800;
+  letter-spacing:.045em;
+  text-transform:uppercase;
+  text-shadow:0 1px 2px rgba(0,56,110,.35);
+}
+
+.tabs{display:flex;justify-content:center;gap:10px;margin:0 auto 27px;flex-wrap:wrap}
+.tab{background:#ffffff0b;color:#d8def1;border:1px solid #aebce955;box-shadow:none;padding:12px 22px;letter-spacing:.09em}
+.tab.active{background:linear-gradient(135deg,#d9d5ff,#b8c9ed);color:#172039;border-color:transparent}
+.tab-panel[hidden]{display:none}
+.opening{margin-bottom:25px}
+.opening button,.reasons-card button{background:linear-gradient(135deg,#d9d5ff,#b8c9ed);color:#172039}
+.letter{background:linear-gradient(145deg,#fbf8f2,#eee9e3)}
+.letter:before{border-color:rgba(211,246,255,.42)}
+.salutation,.signoff,.signature{color:#d9f3ff!important}
+.reasons-card{max-width:720px;margin:0 auto;padding:clamp(30px,6vw,58px) clamp(24px,6vw,55px);text-align:center;border:1px solid #b8c9ed44;border-radius:22px;background:linear-gradient(145deg,#ffffff12,#ffffff05);box-shadow:0 25px 80px #0005;backdrop-filter:blur(14px)}
+.reasons-card h2{font-size:clamp(2rem,6vw,3.2rem);font-weight:400;margin:15px 0 10px;letter-spacing:-.035em}
+.reason-intro{max-width:440px;margin:0 auto;color:#c7d0e7;font-size:1rem;line-height:1.7}
+.reason-orbit{height:58px;display:flex;align-items:center;justify-content:center;gap:32px;color:#c9c3ff;font-size:1.25rem}
+.reason-display{min-height:185px;margin:12px 0 25px;padding:25px 20px;border:1px solid #c7cfff33;border-radius:16px;background:radial-gradient(ellipse at center,#aab9ef18,transparent 75%);display:flex;flex-direction:column;align-items:center;justify-content:center;transition:opacity .2s,transform .2s}
+.reason-display:not(.show){opacity:.55;transform:scale(.985)}
+.reason-display p{font-size:clamp(1.25rem,4vw,1.8rem);line-height:1.55;color:#f2efff;max-width:510px;margin:12px auto 0}
+.reason-star{font-size:1.5rem;color:#d8caff}
+.reason-count{font: .72rem/1.7 system-ui,sans-serif;letter-spacing:.04em;color:#9daacb;margin:17px 0 0}
+.footer{color:#b4bfdc}
+.footer .heart{color:#d5c5ff}
+.small-note{color:#8795b9!important}
+
+@media(max-width:520px){main{padding:35px 15px 50px}.hero{padding-top:30px}.letter{border-radius:3px}.letter:before{inset:8px}.letter p{line-height:1.82}}
+@media(prefers-reduced-motion:no-preference){.hero{animation:rise .9s ease both}.letter{animation:paper .8s ease both}@keyframes rise{from{opacity:0;transform:translateY(15px)}to{opacity:1;transform:none}}@keyframes paper{from{opacity:0;transform:translateY(18px) rotateX(2deg)}to{opacity:1;transform:none}}}
+
+/* Final mobile readability and constellation transmission overrides */
+.letter{
+  background:
+    radial-gradient(ellipse at 18% 0%,rgba(137,222,255,.13),transparent 48%),
+    linear-gradient(145deg,#174d7b 0%,#123e69 55%,#102f55 100%) !important;
+  color:#f1f8ff !important;
+  border:1px solid rgba(160,226,255,.8) !important;
+  border-radius:8px !important;
+  box-shadow:0 14px 42px rgba(0,0,0,.32),0 0 18px rgba(80,190,255,.19),inset 0 0 0 3px rgba(215,247,255,.07) !important;
+}
+.letter:before{
+  border:1px solid rgba(197,237,255,.38) !important;
+  border-radius:4px !important;
+}
+.letter .transmission-label{
+  color:#bfeaff !important;
+}
+.letter .salutation{
+  color:#e6f7ff !important;
+}
+.letter p,
+.letter p.signoff,
+.letter p.signature{
+  color:#f1f8ff !important;
+  text-shadow:0 1px 1px rgba(0,20,45,.22);
+}
+.letter p.signature{
+  color:#d8efff !important;
+}
+.letter .signoff{
+  color:#e3f5ff !important;
+}
+@media(max-width:520px){
+  .letter{
+    padding:clamp(25px,6vw,34px) !important;
+  }
+  .letter p{
+    font-size:1rem !important;
+    line-height:1.85 !important;
+  }
+}
+
+
+/* Reasons tab: match the Constellation message panel */
+.reasons-card{
+  background:
+    radial-gradient(ellipse at 16% 0%,rgba(137,222,255,.13),transparent 48%),
+    linear-gradient(145deg,#174d7b 0%,#123e69 55%,#102f55 100%) !important;
+  border:1px solid rgba(160,226,255,.8) !important;
+  border-radius:8px !important;
+  box-shadow:0 14px 42px rgba(0,0,0,.32),0 0 18px rgba(80,190,255,.19),inset 0 0 0 3px rgba(215,247,255,.07) !important;
+}
+.reasons-card h2{color:#effaff !important}
+.reasons-card .eyebrow{color:#bfeaff !important}
+.reasons-card .reason-intro{color:#e0f3ff !important}
+.reasons-card .reason-orbit{color:#c7efff !important}
+.reasons-card .reason-display{
+  background:rgba(7,37,70,.28) !important;
+  border:1px solid rgba(197,237,255,.38) !important;
+  border-radius:5px !important;
+}
+.reasons-card .reason-display p{color:#f1faff !important}
+.reasons-card .reason-star{color:#c8efff !important}
+.reasons-card .reason-count{color:#c1def2 !important}
+.reasons-card button{
+  background:linear-gradient(135deg,#e1f7ff,#b9e6fa) !important;
+  color:#123b61 !important;
+}
+
+</style>
+</head>
+<body>
+<main>
+  <header class="hero">
+    <div class="eyebrow">Somewhere in this universe, it's always you</div>
+    <h1>To my <em>North Star,</em><br>Ayn.</h1>
+    <div class="system-message" role="status">
+      <span class="system-message-text">[ THE CONSTELLATION ‘CONSTANT OF KOMOREBI’ IS LOOKING AT YOU. ]</span>
+    </div>
+    <div class="ornament" aria-hidden="true">✦　✧　✦</div>
+  </header>
+
+  <nav class="tabs" aria-label="Anniversary pages">
+    <button class="tab active" type="button" data-tab="letter-panel" aria-selected="true">Our letter</button>
+    <button class="tab" type="button" data-tab="reasons-panel" aria-selected="false">Why I love you</button>
+  </nav>
+
+  <section class="tab-panel" id="letter-panel">
+  <div class="opening" id="opening">
+    <button type="button" id="openLetter" aria-controls="letter" aria-expanded="false">Unseal your letter&nbsp; ✧</button>
+  </div>
+
+  <section class="letter-wrap">
+    <article class="letter" id="letter" hidden>
+      <div class="letter-inner">
+        <div class="transmission-label">✦　CONSTELLATION MESSAGE　✦</div>
+        <h2 class="salutation">To my most beloved Ayn,</h2>
+
+        <p>Sometimes, I find myself thinking about how far we've come. About all the things we've experienced, the memories we've made, the challenges we've faced, and all the little moments that have quietly become some of the most important parts of my life.</p>
+
+        <p>When I look back, I realize that we've come a long way. We've fought, grown, changed, and learned things about each other and ourselves along the way.</p>
+
+        <p>We weren't always perfect, and our journey wasn't always easy, but somehow, here we are. Still writing our story, still making memories, and still finding new reasons to love each other.</p>
+
+        <p>And that's what makes this anniversary so special to me. Because when I look at how far we've come, I don't just feel grateful for everything we've already experienced. I feel excited about everything that's still waiting for us.</p>
+
+        <p>There are still so many places we haven't been, things we haven't tried, dreams we haven't fulfilled, and memories we haven't made. There are countless ordinary days ahead of us that I hope we'll get to spend together. More laughter, more adventures, more lessons, and even more moments when we'll look back and realize just how much we've grown.</p>
+
+        <p>And there is no one else in this world with whom I'd rather experience all of it than you.</p>
+
+        <p>I don't know exactly what the future holds for us. I can't promise that every day will be easy or that we'll never face difficult seasons again. But I can promise that I want to keep moving forward with you. To keep learning, understanding, supporting, and growing alongside you.</p>
+
+        <p>I don't want us to simply look back someday and say that we had beautiful years together. I want us to look back and realize that we built a beautiful life together.</p>
+
+        <p>And if there's one thing I hope you never forget, it's that this isn't all there is. We haven't reached the end of our story. We are still becoming, still discovering, and still finding our way through this world together.</p>
+
+        <p>We've already come so far, my love. And yet, somehow, I feel like our greatest adventures are still ahead of us.</p>
+
+        <p>And I want you to remember that if life gave me the chance to meet you all over again, knowing that I'd have to go through all the pain of the past, even the experiences I'd rather forget, and knowing everything that we'd go through, I would still find my way to you. I would still choose you, again and again, if it meant that I could be with you.</p>
+
+        <p class="signoff">Happy Anniversary, Ayn.</p>
+        <p>Here's to everything we've been, everything we are, and everything we're still going to become.</p>
+        <p class="signature">I love you. ♡</p>
+      </div>
+    </article>
+  </section>
+  </section>
+
+  <section class="tab-panel" id="reasons-panel" hidden>
+    <div class="reasons-card">
+      <div class="eyebrow">A little reminder from my universe</div>
+      <h2>Reasons I adore you</h2>
+      <p class="reason-intro">Whenever you need a reminder, tap the button and let the universe pick one for you.</p>
+      <div class="reason-orbit" aria-hidden="true"><span>✦</span><span>✧</span><span>·</span><span>✦</span></div>
+      <div class="reason-display" id="reasonDisplay" aria-live="polite">
+        <span class="reason-star">✧</span>
+        <p>There are so many things I love about you.<br>Let me show you one.</p>
+      </div>
+      <button type="button" id="reasonButton">Pick a reason&nbsp; ✦</button>
+      <p class="reason-count" id="reasonCount">A little collection of reasons, just for you.</p>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="heart">✧</div>
+    <p>Our story is still being written.</p>
+  </footer>
+</main>
+<script>
+const tabs = document.querySelectorAll('.tab');
+const panels = document.querySelectorAll('.tab-panel');
+tabs.forEach(tab => tab.addEventListener('click', () => {
+  tabs.forEach(item => {
+    const selected = item === tab;
+    item.classList.toggle('active', selected);
+    item.setAttribute('aria-selected', String(selected));
+  });
+  panels.forEach(panel => panel.hidden = panel.id !== tab.dataset.tab);
+}));
+
+const button = document.getElementById('openLetter');
+const letter = document.getElementById('letter');
+button.addEventListener('click', () => {
+  const isOpen = !letter.hidden;
+  letter.hidden = isOpen;
+  button.setAttribute('aria-expanded', String(!isOpen));
+  button.innerHTML = isOpen ? 'Open your letter&nbsp; ✧' : 'Close your letter&nbsp; ✧';
+  if (!isOpen) {
+    window.setTimeout(() => letter.scrollIntoView({behavior:'smooth', block:'start'}), 80);
+  }
+});
+
+const reasons = [
+  "Her eyes.",
+  "Her smile.",
+  "Her voice.",
+  "Her personality.",
+  "I can be myself with her.",
+  "She taught me the meaning of love without trying.",
+  "She's always there for me, no matter what.",
+  "Her smile makes me smile.",
+  "She makes me a better person.",
+  "She takes care of me when I forget to.",
+  "She lets me tell her my awkward stories.",
+  "She's patient with me.",
+  "She gives me butterflies that I've never felt with anyone else.",
+  "She's gentle with me.",
+  "She makes the little kid inside of me feel safe.",
+  "She understands me.",
+  "She came into my life and instantly made it better.",
+  "She makes me feel loved.",
+  "She makes me feel seen.",
+  "She doesn't let anything come between us.",
+  "Her energy.",
+  "Her pure heart.",
+  "She lets me be weird with her.",
+  "She matches my weirdness.",
+  "She understands all of me, even the not-so-great parts.",
+  "She appreciates me.",
+  "She's kind to those who are close to her.",
+  "Her loyalty.",
+  "She's honest with me.",
+  "Her 'flaws.'",
+  "Her quiet curiosity.",
+  "Her silence.",
+  "Even when she forgets the small details about me.",
+  "Her soul.",
+  "She completes me.",
+  "She makes my heart smile.",
+  "She never judges me.",
+  "Her soul connected with mine before I even got close to her.",
+  "She talks to me about anything.",
+  "She assures me everything will be okay.",
+  "She makes me feel comfortable.",
+  "She's perfectly imperfect.",
+  "She wants the best for me.",
+  "She helps me see things from a better perspective.",
+  "She wants the same goals in life that I do.",
+  "She's shy, yet open with me.",
+  "She cherishes our relationship, even if it's not officially 'us' yet.",
+  "She knows me better than anyone else.",
+  "She always tries her best.",
+  "She's my soulmate.",
+  "She's my best friend.",
+  "She supports me.",
+  "She always considers me.",
+  "Her independence.",
+  "Her heart is more precious than gold.",
+  "She calls me Cons.",
+  "She's perfectly silly from time to time.",
+  "Her hair.",
+  "She sees the best in me.",
+  "She makes me feel proud.",
+  "She's my dream.",
+  "Her thoughtfulness.",
+  "She's seen the bad parts of me and still understands me.",
+  "She has my heart.",
+  "She makes my day feel lighter.",
+  "She brightens my days.",
+  "She makes me feel secure.",
+  "She opens her heart to me, even when it's hard.",
+  "She's easy to love.",
+  "Her sensitivity.",
+  "Her charm.",
+  "She constantly surprises me.",
+  "She's smart.",
+  "She's dedicated to the things she wants.",
+  "She's always open-minded.",
+  "Her strength.",
+  "Her passion for learning.",
+  "Her ambition to achieve her goals.",
+  "She helped me build my self-confidence.",
+  "She lets me be vulnerable when I have to.",
+  "She's never made me feel less human for feeling my emotions.",
+  "She reminds me that I'm enough.",
+  "She values the time we spend together.",
+  "Her messages always make me smile.",
+  "Her humor.",
+  "Her trust in me.",
+  "She helps me when I need it.",
+  "She comforts me when I don't know what to do.",
+  "She's everything to me.",
+  "She makes me feel important.",
+  "She accepts me for who I am.",
+  "I love thinking about her.",
+  "I love how my heart smiles when I see her.",
+  "I love how she came into my life unexpectedly.",
+  "I love how she tries to see a future with me in it.",
+  "I love how she makes me smile, even on my bad days.",
+  "I love how she looks at me and smiles.",
+  "I love how soft she is with me.",
+  "I love everything about her.",
+  "I just love HER.",
+  "I love how she makes fun of us sometimes.",
+  "I love how witty she is.",
+  "I love her humor.",
+  "I love how she adores cats.",
+  "I love how she still sees the good things in life."
+];
+let drawPile = [];
+let lastReasonIndex = -1;
+const reasonDisplay = document.getElementById('reasonDisplay');
+const reasonButton = document.getElementById('reasonButton');
+const reasonCount = document.getElementById('reasonCount');
+
+function refillDrawPile() {
+  drawPile = Array.from({length: reasons.length}, (_, i) => i);
+  for (let i = drawPile.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [drawPile[i], drawPile[j]] = [drawPile[j], drawPile[i]];
+  }
+  if (drawPile.length > 1 && drawPile[drawPile.length - 1] === lastReasonIndex) {
+    [drawPile[0], drawPile[drawPile.length - 1]] = [drawPile[drawPile.length - 1], drawPile[0]];
+  }
+}
+
+let shownCount = 0;
+reasonButton.addEventListener('click', () => {
+  if (drawPile.length === 0) refillDrawPile();
+  const index = drawPile.pop();
+  lastReasonIndex = index;
+  shownCount++;
+  reasonDisplay.classList.remove('show');
+  window.setTimeout(() => {
+    reasonDisplay.innerHTML = '<span class="reason-star">✦</span><p></p>';
+    reasonDisplay.querySelector('p').textContent = reasons[index];
+    reasonDisplay.classList.add('show');
+  }, 120);
+  reasonCount.textContent = shownCount % reasons.length === 0
+    ? 'You have discovered all 105 reasons. The universe has more to tell you — tap again.'
+    : 'A little reminder from me — ' + (reasons.length - (shownCount % reasons.length)) + ' undiscovered reasons remain this round.';
+});
+</script>
+</body>
+</html>
