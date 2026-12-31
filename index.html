@@ -236,12 +236,44 @@ h1 em{color:#c8b8f0}
     <div class="ornament" aria-hidden="true">✦　✧　✦</div>
   </header>
 
-  <nav class="tabs" aria-label="Anniversary pages">
-    <button class="tab active" type="button" data-tab="letter-panel" aria-selected="true">Our letter</button>
+  <nav class="tabs" aria-label="Constellation messages">
+    <button class="tab active" type="button" data-tab="newyear-panel" aria-selected="true">New Year message</button>
+    <button class="tab" type="button" data-tab="anniversary-panel" aria-selected="false">Anniversary</button>
     <button class="tab" type="button" data-tab="reasons-panel" aria-selected="false">Why I love you</button>
   </nav>
 
-  <section class="tab-panel" id="letter-panel">
+  <section class="tab-panel" id="newyear-panel">
+    <div class="opening" id="newyear-opening">
+      <button type="button" id="openNewYear" aria-controls="newyear-letter" aria-expanded="false">Receive your new message&nbsp; ✧</button>
+    </div>
+    <section class="letter-wrap">
+      <article class="letter" id="newyear-letter" hidden>
+        <div class="letter-inner">
+          <div class="transmission-label">✦　NEW YEAR TRANSMISSION · 2027　✦</div>
+          <h2 class="salutation">To my most beautiful wifeyyy,</h2>
+          <p>It's 2027, and so much has happened. We've faced challenges I never thought we'd have to go through, and we've had fights I never imagined we'd have.</p>
+          <p>And if there's one thing I've learned through all this time, it's that loving someone isn't simply about counting the months we've spent together. It's about all the little moments that made those months worth remembering.</p>
+          <p>Our ordinary days, the unexpected turns, the challenges we faced, and even the moments when all we could do was hold on and hope that things would eventually be alright.</p>
+          <p>Even in those moments when we thought everything would be over, we still found a way to fix things and make our relationship much stronger than before.</p>
+          <p>And sometimes I wonder how many versions of ourselves we've met along the way. How much we've changed, how much we've learned, and how many things we've experienced that the people we were when we first met could never have imagined.</p>
+          <p>Like how perfect the timing had to be for us to begin. Like that moment when I first confessed to you that if it had happened earlier, it wouldn't have worked out, and if it had happened a little later, it would've been too late.</p>
+          <p>Yet, through all those changes and chances, we managed to find each other and be together.</p>
+          <p>And now look at us. It's been a year since we decided to try, and it's been a year of continuing to choose each other again and again, no matter how hard things get.</p>
+          <p>That's why I'm so thankful to you for staying by my side, for knowing me and continuing to learn me. That's also one of the reasons why I love you, and why I'll keep loving you more and more with every passing second.</p>
+          <p>I cannot promise that every coming year will be gentle with us. There will be days when the world feels heavier than it should, moments when things won't go according to our plans, and problems that neither of us ever expected.</p>
+          <p>But I hope you never forget that you don't have to face any of those things alone, because I am here with you, loving you always, in all ways.</p>
+          <p>So, Ayn, Happy New Year. I hope this year brings you more happiness than we've ever had before.</p>
+          <p>And as the year changes, I want to say it again.</p>
+          <p>You're the best thing that happened to me this year. You're the best thing that happened to my life.</p>
+          <p class="signoff">Happy New Year, Aynnn.</p>
+          <p class="signature">I loveee youuuu. ♡</p>
+          <p class="signature">Your Constant.</p>
+        </div>
+      </article>
+    </section>
+  </section>
+
+  <section class="tab-panel" id="anniversary-panel" hidden>
   <div class="opening" id="opening">
     <button type="button" id="openLetter" aria-controls="letter" aria-expanded="false">Unseal your letter&nbsp; ✧</button>
   </div>
@@ -314,17 +346,21 @@ tabs.forEach(tab => tab.addEventListener('click', () => {
   panels.forEach(panel => panel.hidden = panel.id !== tab.dataset.tab);
 }));
 
-const button = document.getElementById('openLetter');
-const letter = document.getElementById('letter');
-button.addEventListener('click', () => {
-  const isOpen = !letter.hidden;
-  letter.hidden = isOpen;
-  button.setAttribute('aria-expanded', String(!isOpen));
-  button.innerHTML = isOpen ? 'Open your letter&nbsp; ✧' : 'Close your letter&nbsp; ✧';
-  if (!isOpen) {
-    window.setTimeout(() => letter.scrollIntoView({behavior:'smooth', block:'start'}), 80);
-  }
-});
+function wireLetterToggle(buttonId, letterId, openText, closeText) {
+  const button = document.getElementById(buttonId);
+  const letter = document.getElementById(letterId);
+  button.addEventListener('click', () => {
+    const isOpen = !letter.hidden;
+    letter.hidden = isOpen;
+    button.setAttribute('aria-expanded', String(!isOpen));
+    button.innerHTML = isOpen ? openText : closeText;
+    if (!isOpen) {
+      window.setTimeout(() => letter.scrollIntoView({behavior:'smooth', block:'start'}), 80);
+    }
+  });
+}
+wireLetterToggle('openNewYear','newyear-letter','Receive your new message&nbsp; ✧','Close this message&nbsp; ✧');
+wireLetterToggle('openLetter','letter','Open the anniversary letter&nbsp; ✧','Close the anniversary letter&nbsp; ✧');
 
 const reasons = [
   "Her eyes.",
